@@ -2,7 +2,7 @@
 
 LIVE LINK : https://nojailbreak.streamlit.app/
 
-We built a machine learning pipeline that catches bad prompts (like jailbreaks or toxic content) before they reach an LLM. We fine-tuned a BERT model that categorizes these threats into 5 different classes. It even supports extracting text from PDFs and images using OCR.
+I built a machine learning pipeline that catches bad prompts (like jailbreaks or toxic content) before they reach an LLM. We fine-tuned a BERT model that categorizes these threats into 5 different classes. It even supports extracting text from PDFs and images using OCR.
 
 ## Features
 * **Real-time scanning:** Instantly checks prompts and shows confidence scores.
